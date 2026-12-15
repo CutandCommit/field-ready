@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='field-ready-cache-v6.2.0-extra-workouts';
+const CACHE='field-ready-cache-v6.4.0-exercise-library';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./cloud-config.js','./cloud.js'];
 // Wait for the user's confirmation on updates rather than silently replacing a running workout.
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS))));
